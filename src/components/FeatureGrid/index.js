@@ -22,7 +22,7 @@ function FeatureGrid(props) {
           textAlign={{ base: "start", md: "center" }}
         >
           <Heading as="h1" size="h1">
-            About this Extension
+            About the extension
           </Heading>
           <Text lineHeight="1.5">
             Enhanced your productivity and efficiency in web browsing with the facilities like these.
